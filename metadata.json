@@ -1,0 +1,5 @@
+{
+  "name": "ColorNest",
+  "description": "A native Android coloring-page library with manual organization, PSD export, local-first imports, and a warm editorial design.",
+  "requestFramePermissions": []
+}
